@@ -1,0 +1,6 @@
+{
+  "name": "Yeleena's Voice Assistant",
+  "description": "A chic personal voice assistant for Yeleena, a fashion business student at ESMOD. Ask anything about her background and skills.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
